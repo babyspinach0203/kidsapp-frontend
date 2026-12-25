@@ -1,0 +1,16 @@
+{
+  "name": "kidsapp-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dynamic web frontend for kidsapp-server learning resources",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "pages:dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.114.17"
+  }
+}

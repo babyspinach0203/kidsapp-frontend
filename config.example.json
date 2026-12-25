@@ -1,0 +1,8 @@
+{
+  "backendUrl": "http://127.0.0.1:8000",
+  "basePath": "",
+  "apiPath": "/api",
+  "token": "",
+  "tokenHeader": "Authorization",
+  "tokenPrefix": "Bearer "
+}

@@ -1,0 +1,10 @@
+name = "kidsapp-frontend"
+compatibility_date = "2024-12-01"
+pages_build_output_dir = "public"
+
+[vars]
+BACKEND_URL = "https://ranging-shamrock-anything.ngrok-free.dev"
+REQUEST_BASE = "/p/8000"
+API_PATH = "/api"
+API_TOKEN_HEADER = "Authorization"
+API_TOKEN_PREFIX = "Bearer "
