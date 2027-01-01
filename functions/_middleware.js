@@ -54,7 +54,7 @@ async function serveAsset(request, env, assetUrl) {
 async function proxy(request, env, config, url, isApi) {
   const backend = new URL(config.backendUrl);
   const backendBase = backend.pathname.replace(/\/+$/, '');
-  const target = new URL(backendBase + config.basePath + url.pathname + url.search, backend.origin);
+  const target = new URL(backendBase + url.pathname + url.search, backend.origin);
 
   const headers = new Headers();
   for (const name of ['accept', 'range', 'content-type']) {
